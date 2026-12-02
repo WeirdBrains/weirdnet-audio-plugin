@@ -2,6 +2,16 @@
 
 Running log for [weirdnet-audio-plugin](https://github.com/WeirdBrains/weirdnet-audio-plugin), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
+## 2026-12-02: released 0.1.0
+
+What changed: the first release with `scripts/weirdnet-release/run cut --first`. Release commit [`31b907b`](https://github.com/WeirdBrains/weirdnet-audio-plugin/commit/31b907baafdb4d208401d762b1f2dbe754b286f4), tag [`v0.1.0`](https://github.com/WeirdBrains/weirdnet-audio-plugin/releases/tag/v0.1.0), on [crates.io](https://crates.io/crates/weirdnet-audio-plugin/0.1.0) and [docs.rs](https://docs.rs/weirdnet-audio-plugin/0.1.0).
+
+Checks run: CI on the commit before the release (green on Linux, macOS and Windows), the release tool's checks (fmt, clippy `-D warnings`, tests, docs), `cargo publish` verification.
+
+Not tested: as in the seed entry.
+
+What's left and next: nothing for this release.
+
 ## 2026-12-02: seeded 0.1.0
 
 What changed: the first version of the crate. `Plugin` (with a `version` that is part of the cache key), `ParamSpec` and `ParamValues` (float with range and unit, bool, choice; resolved against the spec so a plugin only sees complete, valid values), `Registry`, `apply_chain` (steps in order, bypass, the error names the failing step), `chain_cache_key` and `waveform_hash` (BLAKE3, length-prefixed fields, pinned by a golden test), and the built-ins `weirdnet.gain`, `weirdnet.levels` and `weirdnet.frequencies`. It works on [weirdnet-media](https://github.com/WeirdBrains/weirdnet-media)'s `waveform::Waveform` and uses [weirdnet-dsp](https://github.com/WeirdBrains/weirdnet-dsp) for the filters. The example `apply_chain` runs a chain over a WAV. CI on Linux, macOS and Windows, with the vendored `weirdnet-release` (helpers 0.5.1).
