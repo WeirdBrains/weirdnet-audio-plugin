@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-02
+
 ### Added
 
 - `weirdnet.duration`: changes the length of a sound and nothing else. `stretch` makes it `ratio` times as long (or `target_ms` long) with the pitch kept, using Signalsmith Stretch through `weirdnet-dsp` 0.2.1; `trim` cuts to the length with a fade-out and never lengthens. An identity at its defaults.
