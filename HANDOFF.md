@@ -2,6 +2,10 @@
 
 Running log for [weirdnet-audio-plugin](https://github.com/WeirdBrains/weirdnet-audio-plugin), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
+## 2026-12-02: released 0.2.0
+
+Released 0.2.0 (release commit 431160f, tag v0.2.0): the duration plugin and the `stretch` feature. On [crates.io](https://crates.io/crates/weirdnet-audio-plugin/0.2.0) and [docs.rs](https://docs.rs/weirdnet-audio-plugin/0.2.0). CI was green on the commit before it (Linux, macOS, Windows).
+
 ## 2026-12-02: the duration plugin
 
 What changed: `weirdnet.duration` (mode stretch or trim; ratio, target_ms, fade_ms, quality) and the `stretch` cargo feature (default on). It needs `weirdnet-dsp` 0.2.1 (0.2.0 returned silence for sounds under 60 ms; found while testing this plugin and fixed there).
