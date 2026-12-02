@@ -1,0 +1,26 @@
+[package]
+name = "weirdnet-audio-plugin"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Audio plugins for Weirdnet: the Plugin trait, typed parameters, a registry, chain processing with a content-hash cache key, and the built-ins gain, levels and frequencies."
+authors = ["Weird Brains LLC"]
+license = "BSD-3-Clause"
+repository = "https://github.com/WeirdBrains/weirdnet-audio-plugin"
+documentation = "https://docs.rs/weirdnet-audio-plugin"
+readme = "README.md"
+keywords = ["audio", "dsp", "plugin", "effects", "weirdnet"]
+categories = ["multimedia::audio"]
+include = ["src/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+
+[dependencies]
+weirdnet-dsp = "0.1"
+weirdnet-media = "0.2"
+blake3 = "1"
