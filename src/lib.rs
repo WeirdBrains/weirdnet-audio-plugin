@@ -3,7 +3,7 @@
 //! * [`Plugin`] and [`ParamSpec`]: what a plugin is and which parameters it takes (kind, range, default, unit).
 //! * [`ParamValues`]: the values for one use of a plugin. [`ParamSpec`]s validate and resolve them (defaults filled in, unknown names and
 //!   out-of-range values rejected), so a plugin only ever sees complete, valid values.
-//! * [`Registry`]: plugins by id. [`Registry::with_builtins`] has `weirdnet.gain`, `weirdnet.levels`, `weirdnet.frequencies` and `weirdnet.duration`.
+//! * [`Registry`]: plugins by id. [`Registry::with_builtins`] has `weirdnet.gain`, `weirdnet.levels`, `weirdnet.frequencies`, `weirdnet.duration` and `weirdnet.pitch`.
 //! * [`apply_chain`]: runs [`PluginInstance`]s in order; the error says which step failed. [`chain_cache_key`] is the BLAKE3 key a cache
 //!   uses for the result: source content, plugin ids and versions, resolved parameter values; bypassed steps do not count.
 //!

@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- `weirdnet.pitch`: moves the pitch by `semitones` (-24 to +24) and `cents` (-100 to +100). With `preserve_length` (the default) the length stays and Signalsmith Stretch moves the pitch (the crate feature `stretch`); with it off the sound is resampled with cubic interpolation, so the length changes by `1 / ratio`. An identity at its defaults.
+
 ## [0.2.0] - 2026-12-02
 
 ### Added
