@@ -2,6 +2,10 @@
 
 Running log for [weirdnet-audio-plugin](https://github.com/WeirdBrains/weirdnet-audio-plugin), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
+## 2026-12-02: released 0.3.0
+
+Released 0.3.0 (release commit 42b2608, tag v0.3.0): the pitch plugin. On [crates.io](https://crates.io/crates/weirdnet-audio-plugin/0.3.0) and [docs.rs](https://docs.rs/weirdnet-audio-plugin/0.3.0). CI was green on the commit before it (Linux, macOS, Windows).
+
 ## 2026-12-02: the pitch plugin
 
 What changed: `weirdnet.pitch` (semitones, cents, preserve_length, quality). Length-preserving mode uses `weirdnet-dsp`'s `pitch_shift` (needs the `stretch` feature); the other mode resamples with Catmull-Rom interpolation and works without it.
