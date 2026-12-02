@@ -94,6 +94,7 @@ mod tests {
         Waveform::tone(RATE, 440.0, frames, 0.5).unwrap()
     }
 
+    #[cfg(feature = "stretch")]
     fn hz(w: &Waveform) -> f64 {
         let x = w.samples();
         let mid = &x[x.len() / 4..x.len() * 3 / 4];
