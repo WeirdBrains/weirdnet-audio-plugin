@@ -39,6 +39,7 @@ impl Registry {
         r.register(Arc::new(builtin::Gain));
         r.register(Arc::new(builtin::Levels));
         r.register(Arc::new(builtin::Frequencies));
+        r.register(Arc::new(builtin::Duration));
         r
     }
 
@@ -79,7 +80,7 @@ mod tests {
     #[test]
     fn builtins_are_registered_with_unique_ids_and_defaults_that_pass_their_own_checks() {
         let r = Registry::with_builtins();
-        assert_eq!(r.ids().collect::<Vec<_>>(), vec!["weirdnet.frequencies", "weirdnet.gain", "weirdnet.levels"]);
+        assert_eq!(r.ids().collect::<Vec<_>>(), vec!["weirdnet.duration", "weirdnet.frequencies", "weirdnet.gain", "weirdnet.levels"]);
         for id in r.ids() {
             let p = r.get(id).unwrap();
             assert_eq!(p.id(), id);

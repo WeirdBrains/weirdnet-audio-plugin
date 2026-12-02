@@ -21,6 +21,12 @@ dbg_macro = "deny"
 todo = "deny"
 
 [dependencies]
-weirdnet-dsp = "0.1"
+weirdnet-dsp = "0.2.1"
 weirdnet-media = "0.2"
 blake3 = "1"
+
+[features]
+default = ["stretch"]
+# The duration plugin's stretch mode (Signalsmith Stretch, which builds C++ with bindgen: clang and libclang are needed). Without it the
+# plugin still trims, and stretch mode returns an error.
+stretch = ["weirdnet-dsp/stretch"]

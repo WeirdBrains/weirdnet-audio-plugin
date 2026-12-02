@@ -9,7 +9,7 @@ Audio plugins for [Weirdnet](https://net.weirdbrains.com) by [Weird Brains](http
 - `Registry`: plugins by id. `Registry::with_builtins()` has the three built-ins; apps `register` their own.
 - `apply_chain` runs `PluginInstance`s in order (a step can be bypassed); the error says which step failed.
 - `chain_cache_key` is a BLAKE3 key over the source (`waveform_hash`), each active step's plugin id and `version`, and its resolved parameters. Spelled-out defaults and bypassed steps do not change it; the order, any parameter and a plugin version do. Its value for a fixed input is pinned by a test, so a key saved in a project stays valid.
-- Built-ins, each an identity at its defaults: `weirdnet.gain` (`gain_db`, `invert`), `weirdnet.levels` (peak or RMS normalise, a peak ceiling, constant-power pan) and `weirdnet.frequencies` (low, high, band-pass or peaking filter from [weirdnet-dsp](https://crates.io/crates/weirdnet-dsp)).
+- Built-ins, each an identity at its defaults: `weirdnet.gain` (`gain_db`, `invert`), `weirdnet.levels` (peak or RMS normalise, a peak ceiling, constant-power pan) `weirdnet.frequencies` (low, high, band-pass or peaking filter from [weirdnet-dsp](https://crates.io/crates/weirdnet-dsp)) and `weirdnet.duration` (change the length only: `stretch` keeps the pitch, `trim` cuts with a fade; stretch is the crate feature `stretch`, on by default, and needs clang and libclang to build).
 
 ```toml
 [dependencies]
